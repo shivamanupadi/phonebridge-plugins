@@ -1,0 +1,32 @@
+{
+  "name": "phonebridge",
+  "version": "1.0.0",
+  "description": "Use your real iPhone from Codex through the PhoneBridge Mac app.",
+  "author": {
+    "name": "Papermint",
+    "url": "https://papermint.studio"
+  },
+  "homepage": "https://papermint.studio/phonebridge",
+  "repository": "https://github.com/shivamanupadi/phonebridge-plugins",
+  "license": "MIT",
+  "keywords": ["ios", "iphone", "automation", "mobile", "mcp"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PhoneBridge",
+    "shortDescription": "Use your real iPhone from Codex.",
+    "longDescription": "PhoneBridge lets Codex see your iPhone's screen and tap, type, scroll and open apps like a person. It runs on your Mac with a cable and Bluetooth: no Developer Mode, nothing installed on the phone, nothing sent to a PhoneBridge server.",
+    "developerName": "Papermint",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://papermint.studio/phonebridge",
+    "privacyPolicyURL": "https://papermint.studio/phonebridge/privacy",
+    "supportURL": "https://papermint.studio/phonebridge/support",
+    "brandColor": "#FF7F6B",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "What's on my iPhone's screen right now?",
+      "Open Settings on my iPhone and tell me the iOS version."
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phonebridge": {
+      "type": "stdio",
+      "command": "/Applications/PhoneBridge.app/Contents/MacOS/phonebridge-mcp"
+    }
+  }
+}

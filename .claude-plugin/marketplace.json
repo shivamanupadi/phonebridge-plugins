@@ -1,0 +1,20 @@
+{
+  "name": "phonebridge",
+  "owner": {
+    "name": "Papermint",
+    "url": "https://papermint.studio"
+  },
+  "metadata": {
+    "description": "Let Claude Code use your real iPhone through the PhoneBridge Mac app",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "phonebridge",
+      "source": "./plugins/phonebridge",
+      "description": "Use your real iPhone from Claude Code: see the screen, tap, type, scroll and open apps. Runs on your Mac through the PhoneBridge app; nothing goes through a cloud.",
+      "category": "integration",
+      "tags": ["ios", "iphone", "automation", "phone", "mobile", "mcp"]
+    }
+  ]
+}

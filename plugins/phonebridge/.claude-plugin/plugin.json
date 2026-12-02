@@ -1,0 +1,14 @@
+{
+  "name": "phonebridge",
+  "version": "1.0.0",
+  "description": "Use your real iPhone from Claude Code: see the screen, tap, type, scroll and open apps. Runs on your Mac through the PhoneBridge app; nothing goes through a cloud.",
+  "author": {
+    "name": "Papermint",
+    "url": "https://papermint.studio"
+  },
+  "homepage": "https://papermint.studio/phonebridge",
+  "repository": "https://github.com/shivamanupadi/phonebridge-plugins",
+  "license": "MIT",
+  "keywords": ["ios", "iphone", "automation", "phone", "mobile", "mcp"],
+  "mcpServers": "./.mcp.json"
+}
