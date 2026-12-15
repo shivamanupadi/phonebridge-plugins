@@ -11,7 +11,7 @@ type, scroll, swipe and open apps, the way you would.
 ![PhoneBridge while Claude Code uses an iPhone: the phone's screen on the left, each step in plain words on the right, and a Stop button](assets/working.jpg)
 
 This repository holds the plugins for Claude Code and Codex. They connect your AI app to
-[PhoneBridge](https://papermint.studio/phonebridge), a Mac app. The app is paid ($49 once, free to try for a day); the
+[PhoneBridge](https://papermint.studio/phonebridge), a Mac app. The app is paid ($49 once, free to try for 7 days); the
 plugins here are MIT.
 
 ## How it works
