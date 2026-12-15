@@ -1,5 +1,7 @@
 # PhoneBridge: an MCP server for your real iPhone
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shivamanupadi-phonebridge-plugins-87b7af95/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shivamanupadi-phonebridge-plugins-87b7af95)
+
 Let Claude Code, Claude, Cursor, Codex and any other MCP app **see and use a real iPhone**: look at the screen, tap,
 type, scroll, swipe and open apps, the way you would.
 
